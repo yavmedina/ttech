@@ -1,0 +1,14 @@
+{
+  "name": "fakestore-cli",
+  "version": "1.0.0",
+  "description": "CLI para gestionar productos de FakeStore API desde la terminal",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["node", "fetch", "fakestore", "cli"],
+  "author": "Javier Medina",
+  "//": "ISC: licencia que permite usar y modificar el codigo",
+  "license": "ISC"
+}
